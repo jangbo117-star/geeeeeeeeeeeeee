@@ -84,13 +84,22 @@
 #define IDS_FIND_TAB				302
 #define IDS_EXPLORER				305
 #define IDS_EDIT_MENU				306
+#define IDC_DATE_TREE               1000
+#define IDC_LIST_A_LINE             1001
+#define IDC_LIST_B_LINE             1002
+#define IDC_BASKET_LIST             1003
+#define IDC_BUTTON_ADD_ALL          1004
+#define IDC_BUTTON_ADD_SELECTED     1005
+#define IDC_BUTTON_VIEW_DATA        1006
+#define IDC_BUTTON_SEND_MAIL        1007
+#define IDC_BUTTON_DELETE_SELECTED  1008 // 삭제 버튼 ID 추가
 
-// 다음은 새 개체에 사용할 기본값입니다.
-//
+// Next default values for new objects
+// 
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE	310
-#define _APS_NEXT_CONTROL_VALUE		1000
+#define _APS_NEXT_CONTROL_VALUE		1009
 #define _APS_NEXT_SYMED_VALUE		310
 #define _APS_NEXT_COMMAND_VALUE		32771
 #endif
